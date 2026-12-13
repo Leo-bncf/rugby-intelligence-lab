@@ -1,0 +1,49 @@
+match_id,date,kickoff_utc,stage,phase,match_number,venue,city,team_1,team_1_code,team_2,team_2_code,score_1,score_2
+28766,2023-09-08,2023-09-08T19:15:00Z,Pool A,Pool A,1,Stade de France,Saint-Denis,France,FRA,New Zealand,NZL,27,13
+28767,2023-09-09,2023-09-09T11:00:00Z,Pool A,Pool A,2,Stade Geoffroy-Guichard,Saint-Étienne,Italy,ITA,Namibia,NAM,52,8
+28768,2023-09-09,2023-09-09T13:30:00Z,Pool B,Pool B,3,Stade de Bordeaux,Bordeaux,Ireland,IRE,Romania,ROU,82,8
+28769,2023-09-09,2023-09-09T16:00:00Z,Pool C,Pool C,4,Stade de France,Saint-Denis,Australia,AUS,Georgia,GEO,35,15
+28770,2023-09-09,2023-09-09T19:00:00Z,Pool D,Pool D,5,Stade de Marseille,Marseille,England,ENG,Argentina,ARG,27,10
+28771,2023-09-10,2023-09-10T11:00:00Z,Pool D,Pool D,6,Stadium de Toulouse,Toulouse,Japan,JPN,Chile,CHI,42,12
+28772,2023-09-10,2023-09-10T15:45:00Z,Pool B,Pool B,7,Stade de Marseille,Marseille,South Africa,RSA,Scotland,SCO,18,3
+28773,2023-09-10,2023-09-10T19:00:00Z,Pool C,Pool C,8,Stade de Bordeaux,Bordeaux,Wales,WAL,Fiji,FIJ,32,26
+28774,2023-09-14,2023-09-14T19:00:00Z,Pool A,Pool A,9,Stade Pierre-Mauroy,Lille,France,FRA,Uruguay,URU,27,12
+28775,2023-09-15,2023-09-15T19:00:00Z,Pool A,Pool A,10,Stadium de Toulouse,Toulouse,New Zealand,NZL,Namibia,NAM,71,3
+28776,2023-09-16,2023-09-16T13:00:00Z,Pool D,Pool D,11,Stade de Bordeaux,Bordeaux,Samoa,SAM,Chile,CHI,43,10
+28777,2023-09-16,2023-09-16T15:45:00Z,Pool C,Pool C,12,Stade de Nice,Nice,Wales,WAL,Portugal,POR,28,8
+28778,2023-09-16,2023-09-16T19:00:00Z,Pool B,Pool B,13,Stade de la Beaujoire,Nantes,Ireland,IRE,Tonga,TGA,59,16
+28779,2023-09-17,2023-09-17T13:00:00Z,Pool B,Pool B,14,Stade de Bordeaux,Bordeaux,South Africa,RSA,Romania,ROU,76,0
+28780,2023-09-17,2023-09-17T15:45:00Z,Pool C,Pool C,15,Stade Geoffroy-Guichard,Saint-Étienne,Australia,AUS,Fiji,FIJ,15,22
+28781,2023-09-17,2023-09-17T19:00:00Z,Pool D,Pool D,16,Stade de Nice,Nice,England,ENG,Japan,JPN,34,12
+28782,2023-09-20,2023-09-20T15:45:00Z,Pool A,Pool A,17,Stade de Nice,Nice,Italy,ITA,Uruguay,URU,38,17
+28783,2023-09-21,2023-09-21T19:00:00Z,Pool A,Pool A,18,Stade de Marseille,Marseille,France,FRA,Namibia,NAM,96,0
+28784,2023-09-22,2023-09-22T15:45:00Z,Pool D,Pool D,19,Stade Geoffroy-Guichard,Saint-Étienne,Argentina,ARG,Samoa,SAM,19,10
+28785,2023-09-23,2023-09-23T12:00:00Z,Pool C,Pool C,20,Stadium de Toulouse,Toulouse,Georgia,GEO,Portugal,POR,18,18
+28786,2023-09-23,2023-09-23T15:45:00Z,Pool D,Pool D,21,Stade Pierre-Mauroy,Lille,England,ENG,Chile,CHI,71,0
+28787,2023-09-23,2023-09-23T19:00:00Z,Pool B,Pool B,22,Stade de France,Saint-Denis,South Africa,RSA,Ireland,IRE,8,13
+28788,2023-09-24,2023-09-24T15:45:00Z,Pool B,Pool B,23,Stade de Nice,Nice,Scotland,SCO,Tonga,TGA,45,17
+28789,2023-09-24,2023-09-24T19:00:00Z,Pool C,Pool C,24,OL Stadium,Lyon,Wales,WAL,Australia,AUS,40,6
+28790,2023-09-27,2023-09-27T15:45:00Z,Pool A,Pool A,25,OL Stadium,Lyon,Uruguay,URU,Namibia,NAM,36,26
+28791,2023-09-28,2023-09-28T19:00:00Z,Pool D,Pool D,26,Stadium de Toulouse,Toulouse,Japan,JPN,Samoa,SAM,28,22
+28792,2023-09-29,2023-09-29T19:00:00Z,Pool A,Pool A,27,OL Stadium,Lyon,New Zealand,NZL,Italy,ITA,96,17
+28793,2023-09-30,2023-09-30T13:00:00Z,Pool D,Pool D,28,Stade de la Beaujoire,Nantes,Argentina,ARG,Chile,CHI,59,5
+28794,2023-09-30,2023-09-30T15:45:00Z,Pool C,Pool C,29,Stade de Bordeaux,Bordeaux,Fiji,FIJ,Georgia,GEO,17,12
+28795,2023-09-30,2023-09-30T19:00:00Z,Pool B,Pool B,30,Stade Pierre-Mauroy,Lille,Scotland,SCO,Romania,ROU,84,0
+28796,2023-10-01,2023-10-01T15:45:00Z,Pool C,Pool C,31,Stade Geoffroy-Guichard,Saint-Étienne,Australia,AUS,Portugal,POR,34,14
+28797,2023-10-01,2023-10-01T19:00:00Z,Pool B,Pool B,32,Stade de Marseille,Marseille,South Africa,RSA,Tonga,TGA,49,18
+28798,2023-10-05,2023-10-05T19:00:00Z,Pool A,Pool A,33,OL Stadium,Lyon,New Zealand,NZL,Uruguay,URU,73,0
+28799,2023-10-06,2023-10-06T19:00:00Z,Pool A,Pool A,34,OL Stadium,Lyon,France,FRA,Italy,ITA,60,7
+28800,2023-10-07,2023-10-07T13:00:00Z,Pool C,Pool C,35,Stade de la Beaujoire,Nantes,Wales,WAL,Georgia,GEO,43,19
+28801,2023-10-07,2023-10-07T15:45:00Z,Pool D,Pool D,36,Stade Pierre-Mauroy,Lille,England,ENG,Samoa,SAM,18,17
+28802,2023-10-07,2023-10-07T19:00:00Z,Pool B,Pool B,37,Stade de France,Saint-Denis,Ireland,IRE,Scotland,SCO,36,14
+28803,2023-10-08,2023-10-08T11:00:00Z,Pool D,Pool D,38,Stade de la Beaujoire,Nantes,Japan,JPN,Argentina,ARG,27,39
+28804,2023-10-08,2023-10-08T15:45:00Z,Pool B,Pool B,39,Stade Pierre-Mauroy,Lille,Tonga,TGA,Romania,ROU,45,24
+28805,2023-10-08,2023-10-08T19:00:00Z,Pool C,Pool C,40,Stadium de Toulouse,Toulouse,Fiji,FIJ,Portugal,POR,23,24
+28806,2023-10-14,2023-10-14T15:00:00Z,Quarter-final,Quarter-final 1,41,Stade de Marseille,Marseille,Wales,WAL,Argentina,ARG,17,29
+28807,2023-10-14,2023-10-14T19:00:00Z,Quarter-final,Quarter-final 2,42,Stade de France,Saint-Denis,Ireland,IRE,New Zealand,NZL,24,28
+28808,2023-10-15,2023-10-15T15:00:00Z,Quarter-final,Quarter-final 3,43,Stade de Marseille,Marseille,England,ENG,Fiji,FIJ,30,24
+28809,2023-10-15,2023-10-15T19:00:00Z,Quarter-final,Quarter-final 4,44,Stade de France,Saint-Denis,France,FRA,South Africa,RSA,28,29
+28810,2023-10-20,2023-10-20T19:00:00Z,Semi-final,Semi-final 1,45,Stade de France,Saint-Denis,Argentina,ARG,New Zealand,NZL,6,44
+28811,2023-10-21,2023-10-21T19:00:00Z,Semi-final,Semi-final 2,46,Stade de France,Saint-Denis,England,ENG,South Africa,RSA,15,16
+28812,2023-10-27,2023-10-27T19:00:00Z,Bronze Final,Bronze Final,47,Stade de France,Saint-Denis,Argentina,ARG,England,ENG,23,26
+28813,2023-10-28,2023-10-28T19:00:00Z,Final,Final,48,Stade de France,Saint-Denis,New Zealand,NZL,South Africa,RSA,11,12

@@ -1,0 +1,8 @@
+# For the scripts in video/ (they run on a computer with an NVIDIA graphics card).
+# PyTorch with CUDA is installed from the PyTorch index, for example:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+ultralytics>=8.4      # YOLO11 + ByteTrack / BoT-SORT (AGPL-3.0 licence)
+opencv-python>=4.10
+numpy
+matplotlib
+lap                   # used by the trackers

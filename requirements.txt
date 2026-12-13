@@ -1,0 +1,8 @@
+# Data, statistics, RAG and notebooks (runs on any laptop, no graphics card needed)
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+nbformat
+jupyter
+# Video scripts: see video/requirements-video.txt (they need an NVIDIA graphics card)

@@ -1,0 +1,6 @@
+match_id,espn_event_id,date,kickoff_utc,stage,match_number,venue,city,opponent,opponent_code,france_score,opponent_score,result
+28766,596154,2023-09-08,2023-09-08T19:15:00Z,Pool A,1,Stade de France,Saint-Denis,New Zealand,NZL,27,13,W
+28774,596162,2023-09-14,2023-09-14T19:00:00Z,Pool A,9,Stade Pierre-Mauroy,Lille,Uruguay,URU,27,12,W
+28783,596171,2023-09-21,2023-09-21T19:00:00Z,Pool A,18,Stade de Marseille,Marseille,Namibia,NAM,96,0,W
+28799,596187,2023-10-06,2023-10-06T19:00:00Z,Pool A,34,OL Stadium,Lyon,Italy,ITA,60,7,W
+28809,596197,2023-10-15,2023-10-15T19:00:00Z,Quarter-final,44,Stade de France,Saint-Denis,South Africa,RSA,28,29,L

@@ -1,0 +1,18 @@
+# World Rugby / Opta data: private study only, never commit (see docs/PROVENANCE.md)
+data/raw/
+data/processed/
+data/derived/
+# reference tables are our own work and ARE versioned
+!data/reference/
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/video_frames/
+# video clips and results stay local (large files); the calibration is my own numbers and IS versioned
+data/video/*
+!data/video/calibration/
+data/video/calibration/*.png
+
+# my notebooks exported WITH their outputs (contain World Rugby data): private
+data/notebook_html/

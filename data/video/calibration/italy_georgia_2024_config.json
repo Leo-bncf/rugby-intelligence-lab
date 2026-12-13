@@ -1,0 +1,22 @@
+{
+  "name": "italy_georgia_2024",
+  "clip": "data/video/clips/italy_georgia_2024.mp4",
+  "reference_time_s": 1.0,
+  "length_m": 100,
+  "crop_top_px": 650,
+  "posts": [[618, 1003, 0, -2.8], [832, 999, 0, 2.8], [882, 746.5, 100, -2.8], [950.5, 745, 100, 2.8]],
+  "lines": {
+    "near try line": [[0, 1006], [1920, 996], [0, 1920]],
+    "5 m line": [[0, 972], [1920, 960], [0, 1920]],
+    "22 m line": [[0, 887], [1920, 872], [0, 1920]],
+    "right touchline": [[1310, 740], [1920, 980], [1300, 1920]],
+    "left touchline": [[0, 895], [590, 755], [0, 600]]
+  },
+  "line_metres": {
+    "near try line": ["x", 0], "5 m line": ["x", 5], "22 m line": ["x", 22],
+    "right touchline": ["y", "W-0"], "left touchline": ["y", 0]
+  },
+  "crossings": [["near try line", "right touchline"], ["5 m line", "right touchline"],
+                ["22 m line", "right touchline"], ["22 m line", "left touchline"]],
+  "extra_points": [[1690, 958, 5, "W-5"], [1342, 958, 5, "W-15"]]
+}
