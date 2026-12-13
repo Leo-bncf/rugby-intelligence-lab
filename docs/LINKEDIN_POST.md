@@ -1,7 +1,8 @@
 # LinkedIn post (draft)
 
-> Draft to edit and post myself. Attach `data/video/live/live_view_h264.mp4` (the side-by-side live view) or
-> `docs/img/live_view.gif`, plus `docs/img/yolo_feature_maps.png` as a second image if wanted.
+> Draft to edit and post myself. Best format: upload `data/linkedin/rugby_intelligence_lab_carousel.pdf` as a
+> document (a 6-slide carousel; made by `scripts/make_linkedin_slides.py`). Alternative: the video
+> `data/video/live/live_view_h264.mp4`, or single images `data/linkedin/slide_1.png` ... `slide_6.png`.
 
 ---
 
@@ -12,6 +13,7 @@ What it does:
 🔎 A small research assistant (RAG) that answers only from my own validated documents and cites its sources.
 🎥 Computer vision: YOLO finds the players, K-means sorts them into teams by shirt colour, and a calibrated camera model (homography) places everyone on a 2D map of the pitch, in metres.
 🧠 A look inside the neural network: what its layers "see" on a real rugby frame.
+📋 Tactics from 35,000 match events: possessions, kick or keep, getting out of your own 22.
 
 What I learned is mostly about limits: tracking players in rucks is hard, the ball is too small for a general model, and my GTX 1660 runs at ~6 images/s, not 30.
 

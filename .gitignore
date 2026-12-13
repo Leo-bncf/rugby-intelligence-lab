@@ -16,3 +16,6 @@ data/video/calibration/*.png
 
 # my notebooks exported WITH their outputs (contain World Rugby data): private
 data/notebook_html/
+
+# LinkedIn slides: I post them myself
+data/linkedin/
