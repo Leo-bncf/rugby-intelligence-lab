@@ -77,6 +77,19 @@ Benjamini–Hochberg method and only count q < 0.10 as a real result.
   Without Namibia France scored 4 from 16 (25%), close to the average. So this is not a France strength.
 * How sure: descriptive; the lineout result is a lesson in checking by opponent before believing a small p-value.
 
+## F8. Tactics: possessions, kick or keep, exits (notebook 08)
+
+* I split the 48 matches into possessions (about 50 per team and match; a kick that gives the ball away ends one). All points belong
+  to a possession of the scoring team in 96 of 96 team-matches.
+* Where a possession starts decides most of its value: about 2.3 points per possession from the opponent's 22, 0.16 from a team's own 22.
+* France: 0.98 points per possession against a tournament mean of 0.56 (2nd of 20, opponent-adjusted); 4.1 points per possession
+  starting in the opponent's 22 (mean 2.3, 2nd); short possessions (13th for rucks per possession); few turnovers (4th lowest).
+* Kick or keep: like every team, France kicked from deep and kept the ball near the opponent's line; against New Zealand it ended 85%
+  of its possessions in its own half with a kick, much more than in any other match (the "territory first" plan of F3).
+* Exits: France got the ball out of its own 22 after 86% of those possessions (other teams 78%), and the opponent never scored in the
+  60 seconds after them (about 5% of the time for the other teams).
+* How sure: descriptive; nothing survives the correction for testing many numbers.
+
 ## Overall conclusion
 
 In 2023 France looked efficient, disciplined and fond of offloads, with a strong lineout, an average scrum

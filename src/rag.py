@@ -35,7 +35,7 @@ import urllib.request
 import numpy as np
 import pandas as pd
 
-from src import analysis, data_loader, event_analysis
+from src import analysis, data_loader, event_analysis, tactics
 
 OLLAMA_URL = "http://localhost:11434/api/chat"
 MODEL = "qwen3.5:9b"
@@ -281,6 +281,26 @@ def event_cards():
             + ". Compared with France's own margin in the same matches, pair effects are small (most within 4 points "
               "per 80) and cannot be separated from line-ups and game state with 5 matches.")
     chunks.append(make_chunk("pairs:France", "events.csv + on_pitch.csv: pairs of players", text))
+
+    # tactics (notebook 08): possessions, kick or keep, exits from the own 22
+    possessions = tactics.all_possessions(events)
+    team_tactics = tactics.team_match_tactics(possessions, events, data_loader.load_tournament_matches())
+    profile = analysis.france_profile(team_tactics, tactics.TACTICS_METRICS).set_index("metric")
+    exits = tactics.own_22_exits(events, possessions)
+    fr_exits = exits[exits["team"] == "France"]
+    other_exits = exits[exits["team"] != "France"]
+    text = (f"France tactics at RWC 2023 (possessions): France scored {profile.loc['points_per_possession', 'france_raw']:.2f} "
+            f"points per possession against a tournament mean of {profile.loc['points_per_possession', 'tournament_mean']:.2f} "
+            f"(rank {profile.loc['points_per_possession', 'rank_adjusted']} of 20 opponent-adjusted), and "
+            f"{profile.loc['opp22_points_per_possession', 'france_raw']:.1f} points per possession starting in the opponent 22 "
+            f"(mean {profile.loc['opp22_points_per_possession', 'tournament_mean']:.1f}). Short possessions: "
+            f"{profile.loc['rucks_per_possession', 'france_raw']:.2f} rucks per possession (rank "
+            f"{profile.loc['rucks_per_possession', 'rank_adjusted']}). Kick or keep: France ended "
+            f"{profile.loc['kick_end_own_half', 'france_raw']:.0%} of possessions starting in its own half with a kick "
+            f"(85% against New Zealand). Exits from the own 22: the ball got out in {fr_exits['reached_own_half_or_beyond'].mean():.0%} "
+            f"of {len(fr_exits)} possessions (other teams {other_exits['reached_own_half_or_beyond'].mean():.0%}), and the opponent "
+            f"never scored in the next 60 seconds. None of these differences survives the multiple-testing correction.")
+    chunks.append(make_chunk("tactics:France", "events.csv (timeline): possessions, notebook 08", text))
     return chunks
 
 
@@ -462,6 +482,9 @@ EVENT_QUESTIONS = [
     ("How often did France score a try after a lineout near the opponent's line?", {"lineouts:France"}),
     ("In which part of the match did France score the most points?", {"timing:France"}),
     ("Which French players played together the most?", {"pairs:France"}),
+    # notebook 08, written before the tactics card was searched for the first time
+    ("How many points did France score per possession?", {"tactics:France"}),
+    ("How well did France get the ball out of their own 22?", {"tactics:France"}),
 ]
 
 

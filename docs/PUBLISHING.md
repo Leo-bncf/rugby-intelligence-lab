@@ -17,7 +17,7 @@
 | Part | Where it is | What protects it |
 |---|---|---|
 | raw and processed statistics | `data/raw`, `data/processed`, `data/derived` | already excluded by `.gitignore` |
-| tables and charts made from the statistics | the saved outputs of notebooks 02, 03, 04 and 07 | cleared before every push (below) |
+| tables and charts made from the statistics | the saved outputs of notebooks 02, 03, 04, 07 and 08 | cleared before every push (below) |
 | World Rugby match footage | `data/video/private_world_rugby/` (a private 2-minute extract and its notebook) | already excluded by `.gitignore`; the permission request is in `docs/PERMISSION_REQUEST.md` |
 
 ## Steps for the first push
@@ -27,7 +27,8 @@
 
    ```bash
    jupyter nbconvert --clear-output --inplace notebooks/02_official_match_stats.ipynb \
-       notebooks/03_statistical_research.ipynb notebooks/04_rag_assistant.ipynb notebooks/07_match_events.ipynb
+       notebooks/03_statistical_research.ipynb notebooks/04_rag_assistant.ipynb notebooks/07_match_events.ipynb \\
+       notebooks/08_tactics.ipynb
    ```
 
 2. Check what git will publish: no file from `data/raw`, `data/processed`, `data/derived` or `data/video` (except the

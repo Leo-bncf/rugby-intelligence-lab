@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from src import analysis, data_cleaning, data_validation, event_analysis, events, feature_engineering, rag  # noqa: E402
+from src import analysis, data_cleaning, data_validation, event_analysis, events, feature_engineering, rag, tactics  # noqa: E402
 
 
 def made_up_match(france_stats, other_stats):
@@ -178,6 +178,44 @@ class EventTests(unittest.TestCase):
     def test_overlap_of_two_intervals(self):
         self.assertEqual(event_analysis.overlap(0, 100, 60, 200), 40)
         self.assertEqual(event_analysis.overlap(0, 10, 20, 30), 0)
+
+
+class TacticsTests(unittest.TestCase):
+    def made_up_events(self):
+        rows = [
+            # France has the ball: a ruck, then a kick that lands at x = 70 (France attacks towards high x)
+            ("Ruck", "France", 10, 15, None, 0),
+            ("Kick", "France", 12, 18, 70, 0),
+            # Testland has the ball: France tackles (the tackle belongs to the defending team)
+            ("Tackle", "France", 20, 70, None, 0),
+            ("Ruck", "Testland", 22, 30, None, 0),
+            # Testland loses it (the turnover belongs to the team that lost the ball), France scores
+            ("Turnover", "Testland", 30, 35, None, 0),
+            ("Ruck", "France", 35, 60, None, 0),
+            ("Try", "France", 40, 101, None, 5),
+        ]
+        lines = []
+        for event_type, team, t, x, end_x, points in rows:
+            attacks_high = team == "France"
+            lines.append({"match_id": 1, "half": 1, "clock_s": t, "t_s": t, "type": event_type, "team": team,
+                          "player_id": None, "x": x, "y": 50, "end_x": end_x, "end_y": None, "kick_metres": None,
+                          "points": points, "attacks_high_x": attacks_high,
+                          "attack_x": x if attacks_high else 100 - x})
+        return pd.DataFrame(lines)
+
+    def test_possessions_change_with_the_ball(self):
+        p = tactics.possessions_of_match(self.made_up_events())
+        self.assertEqual(list(p["team"]), ["France", "Testland", "France"])
+
+    def test_points_and_endings(self):
+        p = tactics.possessions_of_match(self.made_up_events())
+        self.assertEqual(list(p["ending"]), ["kick", "turnover", "try"])
+        self.assertEqual(p["points"].sum(), 5)
+
+    def test_kick_landing_counts_for_how_far_the_ball_got(self):
+        p = tactics.possessions_of_match(self.made_up_events())
+        self.assertEqual(p.iloc[0]["start_zone"], "own 22")
+        self.assertEqual(p.iloc[0]["max_x"], 70)
 
 
 if __name__ == "__main__":

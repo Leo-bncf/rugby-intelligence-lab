@@ -19,8 +19,10 @@ flowchart LR
     B --> C[Statistics<br/>France vs the tournament]
     A --> E[Match timelines<br/>35,000 events]
     E --> F[Pairs, timing,<br/>lineouts]
+    E --> K[Tactics<br/>possessions, kick or keep]
     C --> D[Research assistant<br/>RAG with citations]
     F --> D
+    K --> D
     V[Match video<br/>open-licence clips] --> Y[YOLO detection<br/>+ tracking]
     Y --> T[Teams<br/>K-means on shirt colours]
     T --> M[2D map<br/>pixels to metres]
@@ -101,6 +103,21 @@ player and place on the pitch (35,000 events for the tournament). I used it for 
   those came against Namibia; without that match France is average. Breaking the result down by opponent stopped me from
   reporting a false finding.
 
+### 7. Tactics: possessions, kick or keep, getting out of the 22 (notebook 08)
+
+The feed does not say which team has the ball at each event, so I worked it out by comparing event counts with the official
+statistics (a tackle belongs to the tackler, a turnover to the team that lost the ball). Then I cut every match into possessions
+(about 50 per team) and looked at where they start, what the team does with the ball and how they end:
+
+* Where a possession starts decides most of its value: about 2.3 points from the opponent's 22, almost nothing from a team's own 22.
+* France were 2nd of 20 for points per possession, kept possessions short, lost the ball rarely, and got out of their own 22 safely
+  (the opponent never scored just after). Against New Zealand they kicked 85% of their possessions from their own half: a
+  "territory first" plan built for that match.
+* From my 2D map I also measured each team's shape at a kick-off (width, depth, position): the events give the ball, the video gives
+  the shape of the whole team.
+
+### Events and video together
+
 On a private extract of a World Cup match I also joined the events to the video with the match clock: the positions recorded by
 Opta and the positions of my 2D map agree within about 2 metres. That footage belongs to World Rugby, so it is not in this
 repository (see below).
@@ -119,7 +136,7 @@ repository (see below).
 ## Data and permissions
 
 * The statistics and timelines come from the World Rugby match centre. Its terms allow personal, non-commercial use only, so the data
-  is not in this repository, and the notebooks that show it (02, 03, 04, 07) are published without their outputs: anyone can run
+  is not in this repository, and the notebooks that show it (02, 03, 04, 07, 08) are published without their outputs: anyone can run
   them on their own machine. I have prepared a permission request (`docs/PERMISSION_REQUEST.md`).
 * The video clips come from Wikimedia Commons under CC BY-SA 4.0 (`docs/VIDEO_CREDITS.md`); my pictures and videos made from them
   are under the same licence.
@@ -141,10 +158,10 @@ python video/live_pitch_view.py italy_georgia_2024.mp4 yolo11s.pt italy_georgia_
 ## Folders
 
 ```
-src/        loading, cleaning, checks, features, statistics, events, RAG (plain Python)
+src/        loading, cleaning, checks, features, statistics, events, tactics, RAG (plain Python)
 scripts/    build the dataset, the events, the data dictionary, the README pictures
 video/      detection, tracking, calibration, live view, event captions, look inside YOLO (need a graphics card)
-notebooks/  02 data · 03 statistics · 04 RAG · 05 video · 06 live map · 07 events
+notebooks/  02 data · 03 statistics · 04 RAG · 05 video · 06 live map · 07 events · 08 tactics
 docs/       where the data comes from, data dictionary, findings, credits, publishing notes, pictures
 tests/      unit tests
 ```
