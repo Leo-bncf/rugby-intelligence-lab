@@ -1,12 +1,14 @@
 # LinkedIn post (draft)
 
-> Draft to edit and post myself. LinkedIn takes either one video or several images in a post, not both, so:
-> * **Option A (recommended): the video.** `data/linkedin/linkedin_video_4x5.mp4` (portrait 4:5, 13 s: the match on top, the
->   2D map below).
-> * **Option B: notebook screenshots.** `data/linkedin/notebook_calibration.png`, `notebook_kmeans.png`, `notebook_network.png`,
->   `notebook_bm25.png` (real screenshots of my Jupyter notebooks). The video can then go in the first comment, or in a second post.
+> Draft to edit and post myself. All visuals are real captures of my Jupyter notebooks (in `data/linkedin/jupyter/`):
+> * **Video:** `jupyter_screen_recording.mp4` (31 s): scrolling through notebook 06, from the calibration maths to the live view
+>   playing with the 2D map, ending on what the neural network "sees".
+> * **Screenshots:** `01_notebook_overview.jpg`, `02_calibration_code_and_chart.jpg`, `03_calibration_check.jpg`,
+>   `04_live_view_and_map.jpg`, `05_inside_the_network.jpg`, `06_kmeans_by_hand.jpg`, `07_teams_by_shirt_colour.jpg`.
 >
-> All these visuals come from open-licence footage (CC BY-SA 4.0, credited) or my own code: no World Rugby statistics charts.
+> LinkedIn takes either one video or several images in a post, not both: post the recording, and the screenshots in a second post
+> (or the other way round). Everything shown comes from open-licence footage (CC BY-SA 4.0, credited) or my own code: no World
+> Rugby statistics.
 
 ---
 
